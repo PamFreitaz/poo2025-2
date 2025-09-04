@@ -1,0 +1,4 @@
+INDEX VERSION 1.134+C:\Users\Serratec2025\Documents\Serratec TIC software\Pen drive\POO\Nova pasta\.metadata\.plugins\org.eclipse.jdt.core
+1865797976.index
+3351338590.index
+1590169572.index
