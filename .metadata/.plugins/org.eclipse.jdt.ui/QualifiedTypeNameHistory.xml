@@ -1,7 +1,31 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <qualifiedTypeNameHistroy>
-    <fullyQualifiedTypeName name="java.util.Scanner"/>
     <fullyQualifiedTypeName name="javax.swing.JOptionPane"/>
     <fullyQualifiedTypeName name="exemplos.Pessoa"/>
     <fullyQualifiedTypeName name="exemplos.TestePessoa"/>
+    <fullyQualifiedTypeName name="exemplos.Produto"/>
+    <fullyQualifiedTypeName name="exemplos.Campeonato"/>
+    <fullyQualifiedTypeName name="Praticar.Funcionario"/>
+    <fullyQualifiedTypeName name="java.io.ObjectInputStream.GetField"/>
+    <fullyQualifiedTypeName name="java.util.Scanner"/>
+    <fullyQualifiedTypeName name="heranca.Funcionario"/>
+    <fullyQualifiedTypeName name="heranca.Diretor"/>
+    <fullyQualifiedTypeName name="heranca.Gerente"/>
+    <fullyQualifiedTypeName name="heranca.ImpostoRenda"/>
+    <fullyQualifiedTypeName name="heranca.PessoaFisica"/>
+    <fullyQualifiedTypeName name="heranca.PessoaJuridica"/>
+    <fullyQualifiedTypeName name="exercicioAula4.AtletaProfissional"/>
+    <fullyQualifiedTypeName name="exercicioAula4.AltelaAmador"/>
+    <fullyQualifiedTypeName name="revisao.Clinica"/>
+    <fullyQualifiedTypeName name="revisao.Anestesista"/>
+    <fullyQualifiedTypeName name="revisao.Pediatra"/>
+    <fullyQualifiedTypeName name="revisao.ControlePgto"/>
+    <fullyQualifiedTypeName name="revisao.Imovel"/>
+    <fullyQualifiedTypeName name="revisao.Empregado"/>
+    <fullyQualifiedTypeName name="interfaces.ImpostoRenda"/>
+    <fullyQualifiedTypeName name="interfaces.Tributos"/>
+    <fullyQualifiedTypeName name="jdk.internal.misc.FileSystemOption"/>
+    <fullyQualifiedTypeName name="jdk.internal.org.jline.terminal.TerminalBuilder.SystemOutput"/>
+    <fullyQualifiedTypeName name="exercicio.Pais"/>
+    <fullyQualifiedTypeName name="exercicio.Atleta"/>
 </qualifiedTypeNameHistroy>
